@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.5: Fixed bottom-sheet modals using position:fixed bottom:0 + min-height:180px for Android WebView"
+  "notes": "v3.6: Explicit 88vh height on mobile bottom sheets so full body & footer render reliably in Android WebView"
 }
