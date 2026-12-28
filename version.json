@@ -1,5 +1,5 @@
 {
-  "version": "3.8",
+  "version": "3.9",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.8: Replaced vh/dvh units on mobile bottom sheets with percentage (%) units for Android WebView"
+  "notes": "v3.9: Added anonymous install/active-user ping to Google Sheets backend"
 }

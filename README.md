@@ -3,7 +3,8 @@
 A mobile-first, single-file MCQ practice & evaluation web app (and Android WebView OTA target) built for **CA Foundation** students, featuring variable-length timed tests, up to 5 concurrent saved sessions, instant scoring & review, and optional Google Sheets cloud sync.
 
 [![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-4f6cff?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/)
-[![Version](https://img.shields.io/badge/Version-v3.8-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
+[![Version](https://img.shields.io/badge/Version-v3.9-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
+[![Download APK](https://img.shields.io/badge/Download-Android%20APK-3b56e6?style=for-the-badge)](https://github.com/atulnotaka/mcq-test-study/releases/latest)
 [![Questions](https://img.shields.io/badge/Question%20Bank-1%2C375%20MCQs-ffb340?style=for-the-badge)](#question-bank-1375-mcqs)
 
 > **Open Live App:** [https://atulnotaka.github.io/mcq-test-study/](https://atulnotaka.github.io/mcq-test-study/)
@@ -98,6 +99,7 @@ Because the entire app is self-contained in [`index.html`](index.html) with zero
 
 ## Version History
 
+- **v3.9:** Added anonymous install/active-user ping (`Installs` sheet) + official GitHub Release APK distribution.
 - **v3.8:** Fixed mobile bottom-sheet sizing in Android WebView using percentage (`%`) layout + `display: block`.
 - **v3.2–v3.7:** Android WebView hit-testing, fixed-overlay, and single-scrollbar sheet compatibility fixes.
 - **v3.1:** 3-step Exam (`CA` + `CS/CMA/CUET/Other MCQs` Coming Soon) → Subject → Paper selector; separated mobile Home and History tabs.
