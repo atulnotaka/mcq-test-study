@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.0: User account onboarding (unique email & password, non-PIN passwords) + Guest mode with history-not-saved caution"
+  "notes": "v4.1: Unique email-only check (removed duplicate password block) and strict @ + . email validation"
 }
