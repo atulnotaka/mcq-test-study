@@ -1,5 +1,5 @@
 {
-  "version": "4.7",
+  "version": "4.8",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.7: Seamless Sign In / Create Account fallback via pull/push when Apps Script returns Unknown action"
+  "notes": "v4.8: Require 8+ character passwords (letters/digits) across Sign Up, Sign In, and Cloud Sync"
 }
