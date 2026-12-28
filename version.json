@@ -1,5 +1,5 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.4: Unified Email ID & Password across onboarding, Cloud Sync, and backend"
+  "notes": "v4.5: Unified Auth + Cloud Sync (prefilled email/password/URL, sends pin+password, @gmail.com only)"
 }
