@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "3.0",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v2.1: Full-size mobile Sync & Pause popups, safe-area padding, Android GAS POST redirect & storage fixes"
+  "notes": "v3.0: Mobile-first redesign, Home always opens first, Pending Tests (up to 5) & History, + FAB with two-step New Test sheet & variable question count (10/20/25/50/All), uncluttered Test topbar with overflow menu, Settings sheet with Dark/Light mode"
 }
