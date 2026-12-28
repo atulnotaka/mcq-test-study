@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "3.1",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v2.1: Full-size mobile Sync & Pause popups, safe-area padding, Android GAS POST redirect & storage fixes"
+  "notes": "v3.1: Fixed FAB & Settings hit-testing on Android WebView, clean single History tab on mobile Home, 3-step New Test sheet (Exam -> Subject -> Paper) with CA active & CS/CMA/CUET/Other MCQs Coming Soon"
 }
