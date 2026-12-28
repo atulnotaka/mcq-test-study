@@ -1,5 +1,5 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.7: Combined display:block (v3.5) with explicit 88vh height (v3.6) for Android WebView bottom sheets"
+  "notes": "v3.8: Replaced vh/dvh units on mobile bottom sheets with percentage (%) units for Android WebView"
 }
