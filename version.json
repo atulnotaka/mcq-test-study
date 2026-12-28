@@ -1,5 +1,5 @@
 {
-  "version": "4.5",
+  "version": "4.6",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.5: Unified Auth + Cloud Sync (prefilled email/password/URL, sends pin+password, @gmail.com only)"
+  "notes": "v4.6: Automatic background OTA update check on app boot"
 }
