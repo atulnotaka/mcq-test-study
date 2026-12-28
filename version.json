@@ -1,5 +1,5 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.4: Fixed .sheet-box 3px collapse in Android WebView by using block layout instead of nested flex-column"
+  "notes": "v3.5: Fixed bottom-sheet modals using position:fixed bottom:0 + min-height:180px for Android WebView"
 }
