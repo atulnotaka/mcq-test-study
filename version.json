@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.6: Explicit 88vh height on mobile bottom sheets so full body & footer render reliably in Android WebView"
+  "notes": "v3.7: Combined display:block (v3.5) with explicit 88vh height (v3.6) for Android WebView bottom sheets"
 }
