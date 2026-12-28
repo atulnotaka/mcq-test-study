@@ -1,5 +1,5 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.2: Android WebView hit-testing & fixed-overlay compatibility fixes, single-scrollbar mobile sheets, safe scroll fallback"
+  "notes": "v3.3: Fixed invisible bottom-sheet modals in Android WebView (flex-basis collapse & sheetUp transform)"
 }
