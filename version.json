@@ -1,5 +1,5 @@
 {
-  "version": "3.9",
+  "version": "4.0",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v3.9: Added anonymous install/active-user ping to Google Sheets backend"
+  "notes": "v4.0: User account onboarding (unique email & password, non-PIN passwords) + Guest mode with history-not-saved caution"
 }
