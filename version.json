@@ -1,5 +1,5 @@
 {
-  "version": "4.3",
+  "version": "4.4",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.3: Updated Cloud Sync modal Sync ID field to Email ID"
+  "notes": "v4.4: Unified Email ID & Password across onboarding, Cloud Sync, and backend"
 }
