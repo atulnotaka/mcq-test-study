@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.1: Unique email-only check (removed duplicate password block) and strict @ + . email validation"
+  "notes": "v4.2: Fixed POST body JSON serialization in auth & install ping (\"undefined\" is not valid JSON)"
 }
