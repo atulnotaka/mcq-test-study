@@ -3,7 +3,7 @@
 A mobile-first, single-file MCQ practice & evaluation web app (and Android WebView OTA target) built for **CA Foundation** students, featuring variable-length timed tests, up to 5 concurrent saved sessions, instant scoring & review, and optional Google Sheets cloud sync.
 
 [![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-4f6cff?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/)
-[![Version](https://img.shields.io/badge/Version-v4.0-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
+[![Version](https://img.shields.io/badge/Version-v5.0-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK-3b56e6?style=for-the-badge)](https://github.com/atulnotaka/mcq-test-study/releases/latest)
 [![Questions](https://img.shields.io/badge/Question%20Bank-1%2C375%20MCQs-ffb340?style=for-the-badge)](#question-bank-1375-mcqs)
 
@@ -99,6 +99,9 @@ Because the entire app is self-contained in [`index.html`](index.html) with zero
 
 ## Version History
 
+- **v5.0:** Branded Q+checkmark SVG logo & 650ms splash screen, polished Welcome/Auth sheet with show/hide password toggle, green-to-indigo gradient Pause sheet, PW+Duolingo Home Streak/Accuracy strip & tactile buttons, and crisp SVG bottom navigation icons.
+- **v4.8:** Minimum 8-character password requirement across Sign Up, Sign In, and Cloud Sync.
+- **v4.7:** Seamless Sign In / Create Account fallback via `pull`/`push` for older Apps Script deployments.
 - **v4.0:** Added account onboarding (unique email & password — any 4+ letters/digits) with Guest mode caution (history & marks not saved without an account).
 - **v3.9:** Added anonymous install/active-user ping (`Installs` sheet) + official GitHub Release APK distribution.
 - **v3.8:** Fixed mobile bottom-sheet sizing in Android WebView using percentage (`%`) layout + `display: block`.

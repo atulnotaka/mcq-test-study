@@ -1,5 +1,5 @@
 {
-  "version": "4.8",
+  "version": "5.0",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.8: Require 8+ character passwords (letters/digits) across Sign Up, Sign In, and Cloud Sync"
+  "notes": "v5.0: Branded Q+check SVG logo & splash screen, polished Welcome/Auth sheet with password show/hide toggle, gradient Pause sheet, PW+Duolingo Home streak/accuracy strip & tactile buttons, crisp SVG bottom nav"
 }
