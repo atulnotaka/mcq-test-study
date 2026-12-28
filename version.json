@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "url": "https://atulnotaka.github.io/mcq-test-study/index.html",
-  "notes": "v4.2: Fixed POST body JSON serialization in auth & install ping (\"undefined\" is not valid JSON)"
+  "notes": "v4.3: Updated Cloud Sync modal Sync ID field to Email ID"
 }
