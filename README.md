@@ -5,6 +5,7 @@ A mobile-first, single-file MCQ practice & evaluation web app (and Android WebVi
 [![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-4f6cff?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/)
 [![Version](https://img.shields.io/badge/Version-v5.0-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK-3b56e6?style=for-the-badge)](https://github.com/atulnotaka/mcq-test-study/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-939dc2?style=for-the-badge)](LICENSE)
 [![Questions](https://img.shields.io/badge/Question%20Bank-1%2C375%20MCQs-ffb340?style=for-the-badge)](#question-bank-1375-mcqs)
 
 > **Open Live App:** [https://atulnotaka.github.io/mcq-test-study/](https://atulnotaka.github.io/mcq-test-study/)
@@ -110,3 +111,9 @@ Because the entire app is self-contained in [`index.html`](index.html) with zero
 - **v3.0:** Home-first UX, up to 5 pending tests, variable question counts (`10/20/25/50/All`), bottom-right `+` FAB, uncluttered single-row test topbar, Dark/Light mode in Settings, and clean marking pills.
 - **v2.1:** Full-size mobile Sync & Pause popups, safe-area padding, Android GAS POST redirect & storage fixes.
 - **v2.0:** Responsive phone & desktop layout, Game Pause, Pending Test persistence, and Google Sheets Sync.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
