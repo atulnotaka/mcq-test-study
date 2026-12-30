@@ -5,7 +5,7 @@ A mobile-first, single-file MCQ practice & evaluation web app (and Android WebVi
 [![Live App](https://img.shields.io/badge/Live%20App-GitHub%20Pages-4f6cff?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/)
 [![Version](https://img.shields.io/badge/Version-v5.0-2ecc7d?style=for-the-badge)](https://atulnotaka.github.io/mcq-test-study/version.json)
 [![Download APK](https://img.shields.io/badge/Download-Android%20APK-3b56e6?style=for-the-badge)](https://github.com/atulnotaka/mcq-test-study/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-939dc2?style=for-the-badge)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-ff6b84?style=for-the-badge)](LICENSE)
 [![Questions](https://img.shields.io/badge/Question%20Bank-1%2C375%20MCQs-ffb340?style=for-the-badge)](#question-bank-1375-mcqs)
 
 > **Open Live App:** [https://atulnotaka.github.io/mcq-test-study/](https://atulnotaka.github.io/mcq-test-study/)
@@ -116,4 +116,4 @@ Because the entire app is self-contained in [`index.html`](index.html) with zero
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+**All Rights Reserved** — Copyright (c) 2026 Atul Notaka. See [LICENSE](LICENSE) for full terms. Personal use only; copying, modifying, merging, publishing, or redistributing any part of this project is prohibited without written permission.
